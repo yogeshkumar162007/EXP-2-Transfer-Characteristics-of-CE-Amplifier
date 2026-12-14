@@ -26,7 +26,8 @@ circuit diagram:
 
 
 simulation result:
-<img width="1600" height="871" alt="Exp 2" src="https://github.com/user-attachments/assets/3cf0abe7-e5a4-41b7-bef6-0efb2068f013" />
+<img width="1600" height="871" alt="exp2" src="https://github.com/user-attachments/assets/755b5e89-696c-41a6-b065-0c2f0d8ac366" />
+
 
 
 
